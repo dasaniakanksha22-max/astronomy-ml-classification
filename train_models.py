@@ -1,7 +1,6 @@
-"""
-Phase 5: Model Training, Cross-Validation, and Evaluation for SDSS Classification.
-Fully aligned with DS605 Course Syllabus (Fundamentals of Machine Learning).
-"""
+# Phase 5: Supervised Learning Models & Benchmarking
+# DS605 Course Project - Akanksha Dasani
+# Evaluates 7 classifiers with 5-fold cross validation and runs the redshift ablation study
 
 import os
 os.environ["LOKY_MAX_CPU_COUNT"] = "1"

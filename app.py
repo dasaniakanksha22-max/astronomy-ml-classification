@@ -1,7 +1,6 @@
-"""
-AstroClassify: SDSS Stellar Object Classification Web Application
-Built with Streamlit for DS605 Course Project (Fundamentals of Machine Learning).
-"""
+# AstroClassify: Streamlit Web Dashboard for SDSS Stellar Object Classification
+# DS605 Course Project - Akanksha Dasani & Daksh Trivedi
+# Provides interactive single-object predictions, batch CSV classification, and model metrics
 
 import os
 os.environ["LOKY_MAX_CPU_COUNT"] = "1"
@@ -561,8 +560,10 @@ with tab5:
 # App Footer
 st.divider()
 st.markdown("""
-<div style="text-align: center; color: #6b7280; font-size: 0.85rem;">
+<div style="text-align: center; color: #6b7280; font-size: 0.88rem;">
     <b>Astronomical Object Classification Project</b> | M.Sc. Data Science Autumn 2026<br>
+    <b>Course:</b> DS605 Fundamentals of Machine Learning (Instructor: Dr. Arpit Rana)<br>
+    <b>Team Members:</b> Daksh Trivedi & Akanksha Dasani<br>
     Sloan Digital Sky Survey (SDSS DR17) | Scikit-Learn • Streamlit • Plotly
 </div>
 """, unsafe_allow_html=True)

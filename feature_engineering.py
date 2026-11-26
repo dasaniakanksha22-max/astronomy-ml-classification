@@ -1,7 +1,6 @@
-"""
-Phase 4: Feature Engineering and Dimensionality Reduction for SDSS Classification.
-Generates engineered features, statistical diagnostics, PCA, and visualization artifacts.
-"""
+# Phase 4: Feature Engineering & PCA
+# DS605 Course Project - Akanksha Dasani
+# Derives astronomical colour indices, curvature features, runs PCA and exports processed dataset
 
 import json
 from pathlib import Path

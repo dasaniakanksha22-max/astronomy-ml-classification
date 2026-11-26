@@ -1,10 +1,15 @@
 # Astronomical Object Classification Using Machine Learning
-### SDSS Stellar Classification Project (SDSS17)
+### SDSS-17 Stellar Classification Project
 
-**Course:** DS605: Fundamentals of Machine Learning  
-**Dataset:** SDSS Stellar Classification Dataset (SDSS17) — 100,000 observations, 18 columns  
+**Course:** DS605: Fundamentals of Machine Learning (M.Sc. Data Science, Semester I, Autumn 2026)  
+**Instructor:** Dr. Arpit Rana  
+**Team Members:**  
+- **Daksh Trivedi** — Phase 1 (Data Ingestion & Cleaning), Phase 2 (Exploratory Data Analysis), Phase 3 (Dashboard Data Preparation)  
+- **Akanksha Dasani** — Phase 4 (Feature Engineering & PCA), Phase 5 (Model Training, Cross-Validation & Ablation Study), Streamlit Web App (`app.py`), Documentation & Reports  
+
+**Dataset:** SDSS Stellar Classification Dataset (SDSS DR17) — 100,000 celestial observations  
 **Classes:** `GALAXY` (59.45%), `STAR` (21.59%), `QSO` (18.96%)  
-**Champion Model:** Random Forest Classifier (**88.20% Accuracy, 0.8524 Macro F1, 0.9653 ROC-AUC**)
+**Best Model:** Random Forest Classifier (**88.20% Test Accuracy, 0.8524 Macro F1, 0.9653 ROC-AUC**)  
 
 ---
 
